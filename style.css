@@ -35,8 +35,8 @@
 .main-nav {
     background-color: #1B1C37;
     color: white;
-    max-width: 85%;
-    /* border-radius:150px; */
+    max-width: 90%;
+    
 }
 
 .btn-nav {
@@ -46,13 +46,42 @@
     padding: 12px 35px;
 }
 
-.main-nav .nav-link {
-    color: white;
+
+
+
+
+
+
+
+.nav-link {
+    position: relative;
 }
 
-.main-nav .nav-link:hover {
-    color: #7579FF
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: #7579FF;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.4s ease;
 }
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -63,7 +92,7 @@
 }
 
 .head-hero {
-    margin-top: clamp(150px, 8vh, 100px);
+    margin-top: clamp(70px, 8vh, 100px);
     line-height: 0.9;
 }
 
@@ -109,6 +138,64 @@
     flex: 1;
 } */
 
+
+.side-hero-pic-1{
+    position: absolute;
+    top:20%;
+    left:92%;
+}
+.side-hero-pic-1 img{
+      width: 120px;
+    height: auto;
+}
+.side-hero-pic-2{
+    position: absolute;
+    bottom: 6%;
+    right: 95.10%;
+   
+}
+.side-hero-pic-2 img{
+    width: 75px;
+    height: auto;
+}
+.side-hero-pic-3{
+    position: absolute;
+    bottom: 60%;
+    left: 24%;
+}
+.side-hero-pic-3 img {
+    width: 65px;
+    height: auto;
+}
+.side-hero-pic-4{
+    position: absolute;
+    top:80%;
+    left: 22%;
+}
+
+
+.side-hero-pic-4 img {
+    width: 160px;
+    height: auto;
+}
+
+.side-hero-pic-5{
+     position: absolute;
+    bottom:35%;
+    right: 89%;
+}
+
+.side-hero-pic-5 img {
+    width:200px;
+    height: auto;
+}
+
+
+
+
+
+
+
 @media (max-width: 767px) {
     .hero-content {
         flex-direction: column;
@@ -122,28 +209,3 @@
         margin-top: 50px;
     }
 }
-
-/* 
-
-
-
- 
-Mobile
- @media (max-width: 767px) {
-    .main-nav {
-        margin: 10px;
-    }
-
-    .navbar-brand {
-        margin-left: 0;
-    }
-
-    .drawer {
-        background-color: #1B1C37;
-        color: white;
-    }
-
-    .drawer .nav-link {
-        color: white;
-    }
-}  */
